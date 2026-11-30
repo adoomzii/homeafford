@@ -1,0 +1,10 @@
+Package: homeafford
+Title: Compare Home Affordability Across U.S. Metro Areas
+Version: 0.0.0.9000
+Authors@R: 
+    person("Adam", "Suleiman", , "adamsuleiman@usf.edu", role = c("aut", "cre"))
+Description: This package estimates monthly mortgage payments from the prices of homes and their interest rates. It also compares housing affordability across U.S. metro areas. The Zillow Home Value Index data is used for six metros, with functions utilized to calculate payments, compare metros side by side, and show how home values have changed over time. This is intended for all participants of academics and potential buyers who want a quick look at housing costs.
+License: MIT + file LICENSE
+Config/roxygen2/version: 8.1.1
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
