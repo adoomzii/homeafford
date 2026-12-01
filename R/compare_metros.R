@@ -35,3 +35,26 @@ compare_metros <- function(rate, down = 0.20, years = 30,
   class(result) <- "affordability"
   result
 }
+
+#' Printing the affordability comparison
+#'
+#' Portrays each metro's typical home value and monthly mortgage payment
+#'
+#' @param x The object of class "affordability"
+#' @param ... Not needed
+#' @return This is the affordability object, but returns invisibly
+#' @examples
+#' print(compare_metros(rate = 0.065))
+#' @export
+print.affordability <- function(x, ...) {
+  cat("Monthly mortgage cost by metro\n")
+  cat("Home values as of:", format(x$date), "\n")
+  cat("Rate:", x$rate*100, "%  Down:", x$down*100, "%  Term:", x$years, "years\n\n")
+
+  tbl <- x$table
+  tbl$home_value <- round(tbl$home_value)
+  tbl$payment <- round(tbl$payment)
+  print(tbl, row.names = FALSE)
+
+  invisible(x)
+}
