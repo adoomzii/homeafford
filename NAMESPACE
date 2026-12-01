@@ -3,3 +3,4 @@
 S3method(print,affordability)
 export(compare_metros)
 export(monthly_payment)
+export(price_trend)
